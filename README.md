@@ -1,22 +1,9 @@
 # RMBotIA
 
-Assistente de atendimento no WhatsApp com inteligência artificial, desenvolvido pela **RM SOFT**.
+Atendimento no WhatsApp com IA, que construí com Python, FastAPI, API do Gemini e Evolution API.
 
-## O que faz
+Ele responde o cliente em texto e áudio, consulta preço e informação que o dono cadastrou, e quando o cliente está pronto para fechar, passa para a equipe. Eu chamo isso de cliente pronto, porque é assim que o dono do negócio entende.
 
-- Responde clientes 24h, em texto e áudio transcrito
-- Consulta preços e informações cadastradas pelo negócio
-- Qualifica o atendimento e entrega o cliente pronto para a equipe fechar
-- Painel para o dono acompanhar as conversas
+Site: https://rmbotia.rmsoft.tech
 
-## Stack
-
-Python • FastAPI • Gemini API • Evolution API • Docker
-
-## Status
-
-- Em produção
-- Teste grátis de 7 dias
-- Site: https://rmbotia.rmsoft.tech
-
-> Repositório de vitrine. O código-fonte é privado por ser produto comercial da RM SOFT.
+O código fica privado porque é produto que eu vendo. Este repositório é só a vitrine dele.
